@@ -8,125 +8,117 @@
 
 ## About Me
 
-I am a cybersecurity student at Old Dominion University and a CompTIA Security+ and Network+ certified IT professional focused on Identity and Access Management (IAM), Privileged Access Management (PAM), and identity security.
+I am a cybersecurity student at Old Dominion University and a CompTIA Security+ and Network+ certified IT professional specializing in Identity and Access Management (IAM), Privileged Access Management (PAM), and identity security.
 
-My experience includes Active Directory administration, Microsoft Entra ID, user provisioning and deprovisioning, authentication troubleshooting, access governance, and enterprise identity lifecycle management.
+My technical experience includes Active Directory, Microsoft Entra ID, Okta, identity lifecycle management, access provisioning, authentication troubleshooting, and identity governance.
 
-I am currently developing my PowerShell automation and IAM/PAM engineering skills through hands-on enterprise lab environments.
+My portfolio documents seven hands-on IAM projects supported by technical screenshots, implementation walkthroughs, and verified results from simulated enterprise environments.
 
 ## Certifications
 
 - CompTIA Security+
 - CompTIA Network+
 
-## Technical Skills
+## Technologies & Tools
 
-### Identity & Access Management
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=for-the-badge)
+![Okta](https://img.shields.io/badge/Okta-00297A?style=for-the-badge&logo=okta)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-2025-0078D6?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge)
 
-- Active Directory
-- Microsoft Entra ID
-- Okta
+## IAM & Identity Security Skills
+
 - Identity Lifecycle Management
 - User Provisioning & Deprovisioning
 - Joiner-Mover-Leaver (JML)
 - Role-Based Access Control (RBAC)
-- Least Privilege
-
-### Identity Security & Governance
-
 - Privileged Identity Management (PIM)
 - Privileged Access Management (PAM)
 - Identity Governance and Administration (IGA)
-- Conditional Access
 - Multi-Factor Authentication (MFA)
+- Conditional Access
 - Access Reviews
-- Temporary Access Pass (TAP)
 - Just-in-Time (JIT) Access
+- Temporary Access Pass (TAP)
+- Least Privilege
 - Zero Trust Fundamentals
 
-### Technologies & Tools
+## Featured Technical Projects
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=for-the-badge)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge)
+### 01 | Enterprise IAM — Microsoft Entra ID
 
-## Featured Projects
+[View Project](https://github.com/JeromeCrawfordJr/Enterprise-IAM-Microsoft-Entra-ID)
 
-### Enterprise Identity & Access Management | Microsoft Entra ID
+Implemented a simulated enterprise identity environment covering identity lifecycle management, group-based application assignments, MFA recovery, FIDO2, emergency access accounts, Conditional Access, PIM, privileged approval workflows, and identity governance.
 
-Designed and implemented a simulated enterprise identity environment covering:
+### 02 | Active Directory Identity Lifecycle Management
 
-- Employee onboarding and offboarding
-- Group-based application access
-- Department transfers
-- MFA recovery
-- FIDO2 authentication
-- Emergency access accounts
-- Privileged Identity Management
-- Conditional Access
-- Access reviews
-- Identity governance and auditing
+[View Project](https://github.com/JeromeCrawfordJr/Active-Directory-Identity-Lifecycle-Management)
 
-### Active Directory Identity Lifecycle Management
+Implemented Joiner-Mover-Leaver workflows using Windows Server 2025 and PowerShell, including employee provisioning, department transfers, access removal, account disablement, and CSV audit reporting.
 
-Configured a Windows Server 2025 Active Directory environment covering:
+### 03 | Active Directory Administration
 
-- User and security group administration
-- Joiner-Mover-Leaver workflows
-- Role-based access control
-- Account provisioning and deprovisioning
-- PowerShell account auditing
-- CSV report generation
+[View Project](https://github.com/JeromeCrawfordJr/Active-Directory-Administration)
 
-### IAM & ServiceNow Ticket Simulations
+Deployed an Active Directory domain controller, configured AD DS and DNS, created departmental organizational units, and administered user accounts and security groups using PowerShell.
 
-Completed simulated enterprise IAM service requests covering:
+### 04 | Active Directory Group Policy
 
-- Access provisioning
-- Access modification
-- Department transfers
-- Access revocation
-- Approval workflows
-- Ticket documentation
+[View Project](https://github.com/JeromeCrawfordJr/Active-Directory-Group-Policy)
 
-### PowerShell for IAM Automation
+Created and linked department-specific Group Policy Objects, configured registry-based security restrictions, verified policy settings, and generated configuration reports.
 
-Currently developing PowerShell skills focused on:
+### 05 | Okta Employee Onboarding & Offboarding
 
-- Active Directory administration
-- User account management
-- Security group auditing
-- Identity reporting
-- IAM workflow automation
+[View Project](https://github.com/JeromeCrawfordJr/Okta-Employee-Onboarding-and-Offboarding)
 
-## Professional Interests
+Simulated employee onboarding and offboarding in Okta, including identity creation, group membership administration, account deactivation, and System Log verification.
 
-- Identity & Access Management
-- Privileged Access Management
-- Identity Security Engineering
-- Identity Governance
-- Zero Trust Architecture
-- PowerShell Automation
+### 06 | Okta Identity Provisioning & Group Management
+
+[View Project](https://github.com/JeromeCrawfordJr/Okta-Identity-Provisioning-and-Group-Management)
+
+Configured employee identities, departmental groups, membership assignments and removal, and verified administrative changes through Okta System Log.
+
+### 07 | Windows Local Account Administration
+
+[View Project](https://github.com/JeromeCrawfordJr/Windows-Local-Account-Administration)
+
+Demonstrated local account provisioning, administrator group auditing, least privilege, account deactivation, and account reactivation.
+
+## Currently Developing
+
+- PowerShell Automation for IAM
+- Advanced Active Directory Administration
+- IAM/PAM Engineering
+- Enterprise Identity Governance
+- Identity Security Automation
 
 ## Career Opportunities
 
-Open to IAM Analyst, IAM Administrator, Identity Security Analyst, PAM Analyst, and Junior IAM Engineer opportunities.
+Open to:
 
-- Virginia
-- Maryland
-- North Carolina
-- Remote Opportunities
+- IAM Analyst
+- IAM Administrator
+- Identity Security Analyst
+- PAM Analyst
+- ICAM Analyst
+- Junior IAM Engineer
+
+Locations: Virginia, Maryland, North Carolina, and Remote.
 
 Willing to obtain a government security clearance.
 
 ## Connect With Me
 
-- Location: Norfolk, Virginia
-- LinkedIn: Add LinkedIn profile link here
+- Norfolk, Virginia
+- LinkedIn: [My LinkedIn Profile](INSERT-LINKEDIN-URL)
 
----https://www.linkedin.com/in/jerome-crawford-jr-b98015391/
+---
 
 Building secure identity environments, strengthening access governance, and developing practical IAM engineering expertise.
