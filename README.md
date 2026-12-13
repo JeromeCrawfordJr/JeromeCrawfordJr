@@ -117,7 +117,7 @@ Willing to obtain a government security clearance.
 ## Connect With Me
 
 - Norfolk, Virginia
-- LinkedIn: [My LinkedIn Profile](INSERT-LINKEDIN-URL)
+- - LinkedIn: [Jerome Crawford Jr.](https://www.linkedin.com/in/jerome-crawford-jr-b98015391/)
 
 ---
 
